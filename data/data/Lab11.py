@@ -79,7 +79,7 @@ def assignment_graph(assignments, submissions):
     scores = get_scores(assignments, submissions)
     if scores is None:
         return
-    plt.hist(scores, bins=[0, 25, 50, 75, 100])
+    plt.hist(scores, bins=[0,5,10,15,20,25,30,35,40,45,50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100])
     plt.xlabel("score (%)")
     plt.ylabel("submissions")
     plt.show()
